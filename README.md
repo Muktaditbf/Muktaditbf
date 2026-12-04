@@ -42,34 +42,39 @@ class Muktadi:
 
 <img src="./assets/h-projects.png" width="100%" alt="Featured projects"/>
 
-<a href="https://github.com/Muktaditbf/churnpulse-customer-churn-prediction"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Muktaditbf&repo=churnpulse-customer-churn-prediction&hide_border=true&bg_color=0b0203&title_color=ff5a12&icon_color=ffb21f&text_color=f3d9c9" alt="ChurnPulse: real-time customer churn prediction"/></a>
 <a href="https://github.com/Muktaditbf/Course-Grounded-Study-Assistant"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Muktaditbf&repo=Course-Grounded-Study-Assistant&hide_border=true&bg_color=0b0203&title_color=ff5a12&icon_color=ffb21f&text_color=f3d9c9" alt="Course-Grounded Study Assistant"/></a>
-<a href="https://github.com/Muktaditbf/at-your-age"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Muktaditbf&repo=at-your-age&hide_border=true&bg_color=0b0203&title_color=ff5a12&icon_color=ffb21f&text_color=f3d9c9" alt="At Your Age"/></a>
-<a href="https://github.com/Muktaditbf/bd-house-price"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Muktaditbf&repo=bd-house-price&hide_border=true&bg_color=0b0203&title_color=ff5a12&icon_color=ffb21f&text_color=f3d9c9" alt="Bangladesh House Price Prediction"/></a>
-<a href="https://github.com/Muktaditbf/repolens"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Muktaditbf&repo=repolens&hide_border=true&bg_color=0b0203&title_color=ff5a12&icon_color=ffb21f&text_color=f3d9c9" alt="RepoLens"/></a>
-<a href="https://github.com/Muktaditbf/Campus-Club-Event-Manager"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Muktaditbf&repo=Campus-Club-Event-Manager&hide_border=true&bg_color=0b0203&title_color=ff5a12&icon_color=ffb21f&text_color=f3d9c9" alt="Campus Club and Event Manager"/></a>
+<a href="https://github.com/Muktaditbf/Project"><img src="https://github.com/Muktaditbf/Project&hide_border=true&bg_color=0b0203&title_color=ff5a12&icon_color=ffb21f&text_color=f3d9c9" alt="Study Assistant Web"/></a>
+<a href="https://github.com/Muktaditbf/mess-pro-app"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Muktaditbf&repo=mess-pro-app&hide_border=true&bg_color=0b0203&title_color=ff5a12&icon_color=ffb21f&text_color=f3d9c9" alt="MESS-PRO"/></a>
+<a href="https://github.com/Muktaditbf/TakaBridge"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Muktaditbf&repo=TakaBridge&hide_border=true&bg_color=0b0203&title_color=ff5a12&icon_color=ffb21f&text_color=f3d9c9" alt="TakaBridge"/></a>
+<a href="https://github.com/Muktaditbf/Cyber-Security-Project"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Muktaditbf&repo=Cyber-Security-Project&hide_border=true&bg_color=0b0203&title_color=ff5a12&icon_color=ffb21f&text_color=f3d9c9" alt="Cyber Security Project"/></a>
+<a href="https://github.com/Muktaditbf/Soccer-Manager"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Muktaditbf&repo=Soccer-Manager&hide_border=true&bg_color=0b0203&title_color=ff5a12&icon_color=ffb21f&text_color=f3d9c9" alt="Soccer Manager"/></a>
 
 </div>
 
-<div align="center"><sub>My projects, ranked by how much they show. Live demos are linked.</sub></div>
+<div align="center"><sub>My projects, ranked by how much they show. Live demos are linked. Pinned above: the 6 I want you to see first.</sub></div>
 
 | # | Project | What it does | Built with |
 |:-:|---|---|---|
-| 1 | **[ChurnPulse](https://github.com/Muktaditbf/churnpulse-customer-churn-prediction)** | Real-time churn prediction: persona-based LightGBM models (85.5% accuracy, ROC-AUC 0.92 on held-out customers), Kafka + Flink streaming, SHAP explanations, retention dashboard | Python · LightGBM · Kafka · Flink · FastAPI · React |
-| 2 | **[Course-Grounded Study Assistant](https://github.com/Muktaditbf/Course-Grounded-Study-Assistant)** | Android tutor that answers only from teacher-approved material, cites its sources, and declines instead of hallucinating | Java · Android · RAG · Firebase |
-| 3 | **[At Your Age…](https://github.com/Muktaditbf/at-your-age)** · [live](https://muktaditbf.github.io/at-your-age/) | Newspaper front pages of what famous people did at your age, from live Wikidata, tested end to end | TypeScript · React · SPARQL · Playwright |
-| 4 | **[Bangladesh House Price](https://github.com/Muktaditbf/bd-house-price)** | Predicts flat prices across 5 cities within ~15% on average (R² 0.82, 5-fold CV); caught duplicate listings that were inflating the baseline score | Python · scikit-learn · pandas |
-| 5 | **[RepoLens](https://github.com/Muktaditbf/repolens)** · [live](https://muktaditbf.github.io/repolens/) | No-login health check for any public GitHub repository, with specific next steps | JavaScript · GitHub API |
-| 6 | **[Campus Club & Event Manager](https://github.com/Muktaditbf/Campus-Club-Event-Manager)** | MySQL stored procedures and triggers, with a Next.js dashboard and an in-browser SQL lab | Next.js · MySQL · TypeScript |
-| 7 | **[TakaBridge](https://github.com/Muktaditbf/TakaBridge)** | Currency converter for Bangladesh: cheapest exchange routes, remittance calculator, rate trends and alerts | Java · Jakarta EE · Oracle |
-| 8 | **[Dude, Where's My Stuff?](https://github.com/Muktaditbf/dude-wheres-my-stuff)** · [live](https://muktaditbf.github.io/dude-wheres-my-stuff/) | Offline-first app that remembers where you put things, from plain-language input | TypeScript · React · PWA · Playwright |
-| 9 | **[MESS-PRO](https://github.com/Muktaditbf/MESS-PRO)** · [live](https://mess-pro-olive.vercel.app) | Shared-meal manager: meals, bazar, deposits, meal rate and balances | Next.js · Supabase · TypeScript |
-| 10 | **[Study Assistant Web](https://github.com/Muktaditbf/Project)** | Web edition of the Study Assistant (in progress): role-based JWT auth and a PostgreSQL + pgvector schema | React · TypeScript · Node.js · PostgreSQL |
-| 11 | **[Cyber Security Project](https://github.com/Muktaditbf/Cyber-Security-Project)** | Penetration-test reports from controlled lab engagements, with defensive recommendations | Kali Linux · Pentesting |
-| 12 | **[CSE Student Routine](https://github.com/Muktaditbf/cse-student-routine)** | Animated daily-routine dashboard with focus mode, live clock and progress | React · Vite · Framer Motion |
-| 13 | **[Soccer Manager](https://github.com/Muktaditbf/Soccer-Manager)** | Club management desktop app: player signing, matches and training | Java · JavaFX · SQLite |
+| 1 | **[Course-Grounded Study Assistant](https://github.com/Muktaditbf/Course-Grounded-Study-Assistant)** | Android tutor that answers only from teacher-approved material, cites its sources, and declines instead of hallucinating | Java · Android · RAG · Firebase |
+| 2 | **[Study Assistant Web](https://github.com/Muktaditbf/Project)** | Web edition of the Study Assistant (in progress): role-based JWT auth and a PostgreSQL + pgvector schema | React · TypeScript · Node.js · PostgreSQL |
+| 3 | **[MESS-PRO](https://github.com/Muktaditbf/mess-pro-app)** · [live](https://mess-pro-olive.vercel.app) | Shared-meal manager: meals, bazar, deposits, meal rate and balances; Google Sheets sync | Next.js · Supabase · TypeScript |
+| 4 | **[TakaBridge](https://github.com/Muktaditbf/TakaBridge)** | Currency converter for Bangladesh: cheapest exchange routes, remittance calculator, rate trends and alerts | Java · Jakarta EE · Oracle |
+| 5 | **[Cyber Security Project](https://github.com/Muktaditbf/Cyber-Security-Project)** | Penetration-test reports from controlled lab engagements, with defensive recommendations | Kali Linux · Pentesting |
+| 6 | **[Soccer Manager](https://github.com/Muktaditbf/Soccer-Manager)** | Club management desktop app: player signing, matches and training | Java · JavaFX · SQLite |
+| 7 | **[ChurnPulse](https://github.com/Muktaditbf/churnpulse-customer-churn-prediction)** | Real-time churn prediction: persona-based LightGBM models (85.5% accuracy, ROC-AUC 0.92 on held-out customers), Kafka + Flink streaming, SHAP explanations, retention dashboard | Python · LightGBM · Kafka · Flink · FastAPI · React |
+| 8 | **[At Your Age…](https://github.com/Muktaditbf/at-your-age)** · [live](https://muktaditbf.github.io/at-your-age/) | Newspaper front pages of what famous people did at your age, from live Wikidata, tested end to end | TypeScript · React · SPARQL · Playwright |
+| 9 | **[Bangladesh House Price](https://github.com/Muktaditbf/bd-house-price)** | Predicts flat prices across 5 cities within ~15% on average (R² 0.82, 5-fold CV); caught duplicate listings that were inflating the baseline score | Python · scikit-learn · pandas |
+| 10 | **[RepoLens](https://github.com/Muktaditbf/repolens)** · [live](https://muktaditbf.github.io/repolens/) | No-login health check for any public GitHub repository, with specific next steps | JavaScript · GitHub API |
+| 11 | **[Campus Club & Event Manager](https://github.com/Muktaditbf/Campus-Club-Event-Manager)** | MySQL stored procedures and triggers, with a Next.js dashboard and an in-browser SQL lab | Next.js · MySQL · TypeScript |
+| 12 | **[Dude, Where's My Stuff?](https://github.com/Muktaditbf/dude-wheres-my-stuff)** · [live](https://muktaditbf.github.io/dude-wheres-my-stuff/) | Offline-first app that remembers where you put things, from plain-language input | TypeScript · React · PWA · Playwright |
+| 13 | **[CSE Student Routine](https://github.com/Muktaditbf/cse-student-routine)** | Animated daily-routine dashboard with focus mode, live clock and progress | React · Vite · Framer Motion |
 | 14 | **[VibrantQRCode](https://github.com/Muktaditbf/VibrantQRCode)** | Gradient QR codes with a centre logo and high error correction | Python · Pillow |
 | 15 | **[TaskMaster](https://github.com/Muktaditbf/TaskMaster)** | Bangla to-do app with dark mode that works offline | HTML · Tailwind CSS |
+| 16 | **[Islamic Reference Tool](https://github.com/Muktaditbf/Islamic-Reference-Tool)** | Finds textual evidence (Dalil) from the Quran and Hadith by topic | Python |
+| 17 | **[Personal Finance Tracker](https://github.com/Muktaditbf/Personal_Finance_Tracker)** | Desktop finance tracker: accounts, budgets, recurring bills, spending charts, Excel/CSV reports | JavaFX · SQLite |
+| 18 | **[Nirvor](https://github.com/Muktaditbf/nirvor)** | Resilient caching DNS resolver for ISPs in Bangladesh: serve-stale, verified local root zone, isolation mode, live dashboard | Rust · React |
+| 19 | **[Lingbao M8 Linux](https://github.com/Muktaditbf/lingbao-m8-linux)** | Linux app for Lingbao M8 gaming mouse: DPI, polling rate, sleep, sensor settings via WebHID | Rust · WebHID |
+| 20 | **[Study Tracker](https://github.com/Muktaditbf/study-tracker)** | Turn a folder of video courses into a day-by-day study plan and track real watch time | Qt · mpv · Web |
 
 <div align="center">
 
