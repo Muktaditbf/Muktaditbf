@@ -43,7 +43,7 @@ class Muktadi:
 <img src="./assets/h-projects.png" width="100%" alt="Featured projects"/>
 
 <a href="https://github.com/Muktaditbf/Course-Grounded-Study-Assistant"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Muktaditbf&repo=Course-Grounded-Study-Assistant&hide_border=true&bg_color=0b0203&title_color=ff5a12&icon_color=ffb21f&text_color=f3d9c9" alt="Course-Grounded Study Assistant"/></a>
-<a href="https://github.com/Muktaditbf/Project"><img src="https://github.com/Muktaditbf/Project&hide_border=true&bg_color=0b0203&title_color=ff5a12&icon_color=ffb21f&text_color=f3d9c9" alt="Study Assistant Web"/></a>
+<a href="https://github.com/Muktaditbf/Project"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Muktaditbf&repo=Project&hide_border=true&bg_color=0b0203&title_color=ff5a12&icon_color=ffb21f&text_color=f3d9c9" alt="Study Assistant Web"/></a>
 <a href="https://github.com/Muktaditbf/mess-pro-app"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Muktaditbf&repo=mess-pro-app&hide_border=true&bg_color=0b0203&title_color=ff5a12&icon_color=ffb21f&text_color=f3d9c9" alt="MESS-PRO"/></a>
 <a href="https://github.com/Muktaditbf/TakaBridge"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Muktaditbf&repo=TakaBridge&hide_border=true&bg_color=0b0203&title_color=ff5a12&icon_color=ffb21f&text_color=f3d9c9" alt="TakaBridge"/></a>
 <a href="https://github.com/Muktaditbf/Cyber-Security-Project"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Muktaditbf&repo=Cyber-Security-Project&hide_border=true&bg_color=0b0203&title_color=ff5a12&icon_color=ffb21f&text_color=f3d9c9" alt="Cyber Security Project"/></a>
